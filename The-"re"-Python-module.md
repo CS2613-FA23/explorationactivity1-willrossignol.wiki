@@ -5,5 +5,5 @@ For the uninitiated, a regular expressions, or regex, is a shorthand representat
 We can use regex to ensure that a string that was input by a user matches our requirements or to find a string that follows a certain format in a document or string.
 
 ## References
-[1] https://docs.python.org/3/library/re.html\
+[1] https://docs.python.org/3/library/re.html \
 [2] https://towardsdatascience.com/everything-you-need-to-know-about-regular-expressions-8f622fe10b03
