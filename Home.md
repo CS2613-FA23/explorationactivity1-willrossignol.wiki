@@ -1,1 +1,3 @@
-Welcome to the explorationactivity1-willrossignol wiki!
+Welcome to the wiki for this first exploration activity!
+
+In this activity, the [re](https://docs.python.org/3/library/re.html) Python module was covered.
