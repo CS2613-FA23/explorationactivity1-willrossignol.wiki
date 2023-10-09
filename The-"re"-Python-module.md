@@ -42,7 +42,33 @@ long_expressions = re.compile(pattern)
 long_expression.fullmatch("Password1!")
 ```
 
+#### The `Match` object
+
+A basic object containing the strings from a match or a search.
+
 #### `search()`
+
+This function uses a regular expression to search a string. The first occurence of the pattern found is returned in a Match object.
+
+#### `findall()`
+
+This function uses a regular expression to search a string. It will return all non-overlapping matches of the pattern as a list of strings or tuples.
+```python
+>>> re.findall(r"\w", "These are words")
+["These", "are", "words"]
+```
+
+#### `match()`
+
+This function returns a Match object for the supplied string if there is a match for the regular expression at the start of the string.
+
+#### 'fullmatch()'
+
+This function is very similar to `match()` but it only returns a Match object if the whole string matches the regular expression.
+
+#### `split()`
+
+#### `sub()`
 
 ## References
 [1] https://docs.python.org/3/library/re.html \
