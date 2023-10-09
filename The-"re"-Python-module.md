@@ -10,11 +10,39 @@ In this activity, regular expressions were used to validate the format of emails
 
 The `re` module that is being used for this activity was first introduced in Python 1.5 [4] on January 3rd 1998 [5]. The module has been in Python's standard library since then. There is however another module called `regex` that, according to the `re` documentation, offers additional functionality and a more thorough Unicode support [1].
 
-## Funcitonalities of the module
+## Functionalities of the module
 
-All of the following information comes from the `re` module documentation [1]
+All of the following information comes from the `re` module documentation. [1] This portion of the page will focus more on the different functions available through the module and less on how to create regular expression patterns.
 
+#### `compile()`
 
+This function is a good tool if you have a long regular expression that you want to use multiple times throughout your code, but you don't want to copy the pattern over and over again everytime you need to use this regular expression. This function takes in a pattern as an argument and returns a regular expression object that can be stored and used throughout an application.
+
+```python
+pattern = (
+        # Start of string
+        "^"
+        # At least one number
+        "(?=.*[0-9]+.*)"
+        # At least one lowercase letter
+        "(?=.*[a-z]+.*)"
+        # At least one uppercase letter
+        "(?=.*[A-Z]+.*)"
+        # At least one special character
+        "(?=.*[!@#$%&_=,/<>?;':^*()+.\"{}\[\]\\\\-]+.*)"
+        # No whitespace characters
+        "(?!.*\s+.*)"
+        # At least 8 characters
+        ".{8,}"
+        # End of string
+        "$"
+    )
+long_expressions = re.compile(pattern)
+
+long_expression.fullmatch("Password1!")
+```
+
+#### `search()`
 
 ## References
 [1] https://docs.python.org/3/library/re.html \
