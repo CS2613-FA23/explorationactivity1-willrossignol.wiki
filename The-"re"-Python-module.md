@@ -62,7 +62,7 @@ This function uses a regular expression to search a string. It will return all n
 
 This function returns a Match object for the supplied string if there is a match for the regular expression at the start of the string.
 
-#### 'fullmatch()'
+#### `fullmatch()`
 
 This function is very similar to `match()` but it only returns a Match object if the whole string matches the regular expression.
 
