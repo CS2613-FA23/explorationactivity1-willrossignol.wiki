@@ -16,7 +16,7 @@ All of the following information comes from the `re` module documentation [1]
 
 ## References
 [1] https://docs.python.org/3/library/re.html \
-[2] https://towardsdatascience.com/everything-you-need-to-know-about-regular-expressions-8f622fe10b03
-[3] https://blog.bitsrc.io/4-practical-use-cases-for-regular-expressions-b6ab140894fd
-[4] https://www.python.org/download/releases/1.5/whatsnew/
+[2] https://towardsdatascience.com/everything-you-need-to-know-about-regular-expressions-8f622fe10b03 \
+[3] https://blog.bitsrc.io/4-practical-use-cases-for-regular-expressions-b6ab140894fd \
+[4] https://www.python.org/download/releases/1.5/whatsnew/ \
 [5] https://python-history.blogspot.com/2009/01/brief-timeline-of-python.html
