@@ -68,7 +68,23 @@ This function is very similar to `match()` but it only returns a Match object if
 
 #### `split()`
 
+This function is used to tokenize a string. It will return a list of strings that do not match the regular expression given in the function call. In other words, the pattern given to this function is the delimiter to split the string.
+
+```python
+>>> re.split(",", "banana,apple,pear,peach")
+["banana", "apple", "pear", "peach"]
+>>> re.split("\W+", "These are words but not this: 123")
+["These", "are", "words", "but", "not", "this"]
+```
+
 #### `sub()`
+
+This functions is used to substitutes substrings that match the regular expression with another string. This is the equivalent of a "Find and replace" action.
+
+```python
+>>> re.sub("\sand\s", " & ", "Ed, Edd, and Eddy")
+"Ed, Edd, & Eddy"
+```
 
 ## References
 [1] https://docs.python.org/3/library/re.html \
